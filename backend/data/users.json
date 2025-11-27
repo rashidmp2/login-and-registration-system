@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ab338617-2018-4b88-9859-d03d990b5768",
+    "email": "test.user@example.com",
+    "password": "$2a$10$nC0YCSmie5Cr92AeLKk/Kuz0ObFUu6h./19ZJ.7EMW3kbsPaD0BrC",
+    "name": "React",
+    "createdAt": "2025-11-26T17:19:01.084Z"
+  },
+  {
+    "id": "8af83269-c90a-443a-89b3-5644a2a3022d",
+    "email": "test.user1@example.com",
+    "password": "$2a$10$GRc2sx9dQg5LzAVk..dESuaUlxjPva91xRv.7.Y0Iz0kf6hwXVI/K",
+    "name": "raashid",
+    "createdAt": "2025-11-26T17:20:27.226Z"
+  }
+]

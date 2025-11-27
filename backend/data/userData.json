@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ab338617-2018-4b88-9859-d03d990b5768",
+    "name": "React",
+    "email": "test.user@example.com",
+    "role": "User",
+    "status": "Active",
+    "createdAt": "2025-11-26T17:19:01.098Z"
+  },
+  {
+    "id": "8af83269-c90a-443a-89b3-5644a2a3022d",
+    "name": "raashid",
+    "email": "test.user1@example.com",
+    "role": "User",
+    "status": "Active",
+    "createdAt": "2025-11-26T17:20:27.233Z"
+  }
+]
